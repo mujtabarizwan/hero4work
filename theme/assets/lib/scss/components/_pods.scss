@@ -1,0 +1,36 @@
+.pods-form-ui-label {
+	@extend .form-label;
+
+} 
+.pods-form-ui-field.pods-form-ui-field-type-paragraph,
+.pods-form-ui-field.pods-form-ui-field-type-text{
+	@extend .form-control;
+
+}
+.pods-field__container {
+	@extend .mb-4;
+}
+.pods-submittable.pods-form {
+	@extend .card; 
+}
+
+.pods-submittable-fields {
+	@extend .card-body; 
+
+}
+.pods-form-front .pods-submit  {
+	float: none !important;
+	@extend .mt-4;
+}
+.pods-submit-button {
+	@extend .btn, .btn-primary, .btn-lg;
+}
+
+.button.pods-dfv-list-add {
+	@extend .btn, .btn-outline-primary;
+	@extend .mt-3;
+
+}
+.pods-form-ui-field.pods-form-ui-field-type-pick.pods-form-ui-field-select {
+	@extend .form-select;
+}

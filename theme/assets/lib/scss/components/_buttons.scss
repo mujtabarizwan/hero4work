@@ -1,0 +1,9 @@
+.btn-checkbox {
+	input[type="checkbox"] + .btn {
+		@extend .btn-outline-primary;
+	}
+	input[type="checkbox"]:checked + .btn {
+		@extend .btn-primary;
+	}
+
+}
